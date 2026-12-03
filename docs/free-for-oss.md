@@ -14,7 +14,7 @@ These are the services we use or plan to use, and what they cost us: free tiers,
 | Shared secrets            | [1Password for Open Source](https://github.com/1Password/for-open-source)      | Free Teams account for eligible projects                                                                      | Apply           |
 | Maps                      | MapLibre with OpenFreeMap or Protomaps                                         | Open source, no key                                                                                           | Use by default  |
 | Product analytics         | [PostHog](https://posthog.com/pricing)                                         | Free tier                                                                                                     | Only if needed  |
-| Funding and expenses      | [Open Collective](https://opencollective.com), [GitHub Sponsors](https://github.com/sponsors) | Free to create. Free to create. [Open Source Collective](https://oscollective.org) takes a fee on income | Fiscal host: Open Source Collective. Apply |
+| Funding and expenses      | [Open Collective](https://opencollective.com), [GitHub Sponsors](https://github.com/sponsors) | Free to create. [Open Source Collective](https://oscollective.org) takes a fee on income | Fiscal host: Open Source Collective. Apply |
 
 ## AI
 
