@@ -1,0 +1,6 @@
+{
+	"name": "Claude (org default)",
+	"description": "@claude on issues and PRs, plus an automatic review of maintainer PRs. Uses the org secret CLAUDE_CODE_OAUTH_TOKEN.",
+	"iconName": "octicon dependabot",
+	"categories": ["TypeScript", "Automation"]
+}

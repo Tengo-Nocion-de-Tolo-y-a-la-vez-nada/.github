@@ -6,9 +6,11 @@ Org-wide docs and defaults for **Tengo Noción de Tolo y a la vez nada**.
 | --- | --- |
 | [`profile/README.md`](profile/README.md) | The org's public profile page |
 | [`docs/stack.md`](docs/stack.md) | The default tech stack and conventions for every project |
+| [`docs/ai.md`](docs/ai.md) | AI-native conventions: agent-ready repos, MCP, llms.txt, LLM features |
+| [`templates/AGENTS.md`](templates/AGENTS.md) | Starting `AGENTS.md` for every new repo |
 | [`docs/free-for-oss.md`](docs/free-for-oss.md) | The free tiers and open source programs we rely on |
 | [`GOVERNANCE.md`](GOVERNANCE.md) | Who decides what, and how money is handled |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md), [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md), [`SECURITY.md`](SECURITY.md), [`.github/`](.github) | Defaults that apply to every repo without its own copy |
-| [`workflow-templates/`](workflow-templates) | Starter CI workflow offered in each repo's **Actions → New workflow** |
+| [`workflow-templates/`](workflow-templates) | Starter workflows (Bun CI, Claude) offered in each repo's **Actions → New workflow** |
 
 To change the stack or governance, open a Discussion first (see [GOVERNANCE.md](GOVERNANCE.md#decisions)).

@@ -16,7 +16,7 @@ New maintainers are invited after sustained contributions, with the agreement of
 
 ## Money
 
-- Funds are held through Open Collective under a fiscal host (still to be chosen), so every income and expense is public.
+- Funds are held on [Open Collective](https://opencollective.com) with [Open Source Collective](https://oscollective.org) as the fiscal host, so every income and expense is public.
 - Spending goes to infrastructure, domains and community needs first. Any expense needs approval from a maintainer other than the person who requested it.
 - No maintainer is paid by default. If that changes, it's a bigger change (see above).
 

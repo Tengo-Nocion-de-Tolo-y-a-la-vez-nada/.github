@@ -30,7 +30,9 @@ If that needs a paid account or a secret to work, that's a bug. Please report it
 - Don't add a new dependency unless the platform or an existing dependency can't do the job. Say why in the PR.
 - Use [Conventional Commits](https://www.conventionalcommits.org) for PR titles (`feat:`, `fix:`, `docs:`…). We squash-merge.
 
-Contributions with AI coding agents are welcome. You are responsible for every line you submit: read it, run it, and test it.
+Contributions made with AI coding agents are welcome. Every repo has an `AGENTS.md` that your agent should read. You are responsible for every line you submit: read it, run it, and test it. Maintainers can close large, low-effort AI-generated PRs. See [docs/ai.md](docs/ai.md).
+
+Maintainers can mention `@claude` on any issue or PR to have it investigate, implement or review.
 
 ## Data contributions
 

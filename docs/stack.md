@@ -30,6 +30,8 @@ A project can diverge from it, but it has to say why in its README.
 | Auth (only when needed) | Email magic link or passkeys, sessions as JWTs signed with [`jose`](https://github.com/panva/jose) in the Worker | No auth vendor, no per-user bill                         |
 | Errors          | [Sentry](https://sentry.io/for/open-source) (open source sponsored plan)                                       | Same tool on Workers, web and mobile                                         |
 | Product analytics | Off by default. If a project needs it, [PostHog](https://posthog.com) free tier, cookieless, with no personal data | Privacy first                                                         |
+| AI in products | Claude through Cloudflare AI Gateway, Workers AI + Vectorize for embeddings and search, a remote MCP server per project, `/llms.txt` on every site. See [ai.md](ai.md) | AI clients are first-class users, and the free tiers cover it |
+| Agents | `AGENTS.md` + `CLAUDE.md` in every repo, `@claude` and automatic PR review through GitHub Actions | Agents work like any other contributor |
 | CI/CD           | GitHub Actions on standard runners, pinned action SHAs, deploys on merge to `main`                             | Free for public repos                                                        |
 | Dependencies and security | Dependabot, CodeQL, secret scanning with push protection, private vulnerability reporting           | Free for public repos                                                        |
 
@@ -46,7 +48,7 @@ packages/
   common/     zod schemas, API types, pure utils
 ```
 
-A root `package.json` provides `lint`, `typecheck`, `format`, `test` and `build`, which run across all workspaces (`bun run --filter '*' <script>`). Every repo has an `AGENTS.md` (with `CLAUDE.md` importing it) so coding agents and humans follow the same rules.
+A root `package.json` provides `lint`, `typecheck`, `format`, `test` and `build`, which run across all workspaces (`bun run --filter '*' <script>`). Every repo starts from [`templates/AGENTS.md`](../templates/AGENTS.md) (with `CLAUDE.md` importing it), so coding agents and humans follow the same rules. A project with data also ships `apps/mcp` or MCP routes inside `apps/api`.
 
 ## Conventions
 

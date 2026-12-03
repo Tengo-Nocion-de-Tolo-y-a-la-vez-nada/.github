@@ -14,7 +14,17 @@ These are the services we use or plan to use, and what they cost us: free tiers,
 | Shared secrets            | [1Password for Open Source](https://github.com/1Password/for-open-source)      | Free Teams account for eligible projects                                                                      | Apply           |
 | Maps                      | MapLibre with OpenFreeMap or Protomaps                                         | Open source, no key                                                                                           | Use by default  |
 | Product analytics         | [PostHog](https://posthog.com/pricing)                                         | Free tier                                                                                                     | Only if needed  |
-| Funding and expenses      | [Open Collective](https://opencollective.com), [GitHub Sponsors](https://github.com/sponsors) | Free to create. A fiscal host charges a fee on income                                       | Decide (see [GOVERNANCE.md](../GOVERNANCE.md)) |
+| Funding and expenses      | [Open Collective](https://opencollective.com), [GitHub Sponsors](https://github.com/sponsors) | Free to create. Free to create. [Open Source Collective](https://oscollective.org) takes a fee on income | Fiscal host: Open Source Collective. Apply |
+
+## AI
+
+| Need | Service | Free how | Status |
+| --- | --- | --- | --- |
+| Coding agent for maintainers, `@claude` in Actions | [Claude for Open Source](https://claude.com/open-source-max) | Claude Max for eligible maintainers, for a limited period. The bar is based on downloads and dependents, so we'll qualify once projects get adopted. Until then, use a maintainer's own plan through `CLAUDE_CODE_OAUTH_TOKEN` | Apply when eligible |
+| Copilot | [GitHub Copilot](https://github.com/features/copilot/plans) | Free tier for everyone, and Copilot Pro free for maintainers of popular projects | Free tier |
+| AI PR review | [CodeRabbit](https://coderabbit.ai) | Free on public repos (check the current terms) | Optional, alongside Claude review |
+| Model gateway | [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) | Free | Use by default |
+| Embeddings, small models, vector search | [Workers AI](https://developers.cloudflare.com/workers-ai/), [Vectorize](https://developers.cloudflare.com/vectorize/) | Free allocations | Use by default |
 
 ## Rules
 
