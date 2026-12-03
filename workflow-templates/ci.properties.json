@@ -1,0 +1,7 @@
+{
+	"name": "Bun CI (org default)",
+	"description": "Lint, typecheck and test a Bun repo following the org stack.",
+	"iconName": "octicon check-circle",
+	"categories": ["TypeScript"],
+	"filePatterns": ["^bun\\.lock$"]
+}

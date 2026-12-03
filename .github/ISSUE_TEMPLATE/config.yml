@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Questions and new project ideas
+    url: https://github.com/orgs/Tengo-Nocion-de-Tolo-y-a-la-vez-nada/discussions
+    about: Ask, propose or discuss in Discussions
+  - name: 🔒 Security vulnerability
+    url: https://github.com/Tengo-Nocion-de-Tolo-y-a-la-vez-nada/.github/blob/main/SECURITY.md
+    about: Report privately, never in a public issue

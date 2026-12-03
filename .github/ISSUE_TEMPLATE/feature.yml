@@ -1,0 +1,15 @@
+name: ✨ Idea
+description: Suggest a feature or improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem / Problema
+      description: Who is this for (producer, roaster, café, barista, drinker…) and what's hard for them today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal / Propuesta
