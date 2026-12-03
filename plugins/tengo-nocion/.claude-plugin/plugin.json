@@ -1,0 +1,10 @@
+{
+	"name": "tengo-nocion",
+	"description": "Org-wide skills for Tengo Noción de Tolo y a la vez nada: new-project bootstrap and review against the org rules.",
+	"version": "0.1.0",
+	"author": {
+		"name": "Tengo Noción de Tolo y a la vez nada"
+	},
+	"repository": "https://github.com/Tengo-Nocion-de-Tolo-y-a-la-vez-nada/.github",
+	"license": "MIT"
+}

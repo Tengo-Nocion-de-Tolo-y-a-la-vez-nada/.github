@@ -10,7 +10,7 @@ New maintainers are invited after sustained contributions, with the agreement of
 
 ## Decisions
 
-- **Day to day**: lazy consensus. Anyone can open a PR. It merges once another maintainer approves and nobody objects.
+- **Day to day**: lazy consensus. Anyone can open a PR. It merges once another maintainer approves and nobody objects. While there are only two maintainers, a docs or chore PR can be merged by its author after 24 hours with no objection.
 - **Bigger changes** (a new project, a change to [the stack](docs/stack.md), a new paid service, a change to these docs): open a Discussion, leave it open for at least 7 days, then decide by consensus among maintainers. Record the outcome in the Discussion.
 - If we can't reach consensus, keep things as they are.
 

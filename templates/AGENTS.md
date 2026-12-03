@@ -2,7 +2,7 @@
 
 <!-- Template: copy to every new repo, add `CLAUDE.md` containing `@AGENTS.md`, then replace the <angle brackets>. Delete this comment. -->
 
-Guidance for humans and coding agents working in this repo. Org-wide rules live in https://github.com/Tengo-Nocion-de-Tolo-y-a-la-vez-nada/.github (`docs/stack.md`, `docs/ai.md`); this file only adds what is specific here.
+Guidance for humans and coding agents working in this repo. Org-wide rules live in https://github.com/Tengo-Nocion-de-Tolo-y-a-la-vez-nada/.github (`docs/stack.md`, `docs/ai.md`); this file only adds what is specific here. Org rules: `docs/engineering.md`. Claude Code users install the org plugin: `/plugin install tengo-nocion --marketplace Tengo-Nocion-de-Tolo-y-a-la-vez-nada/.github`.
 
 ## Product
 

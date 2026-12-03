@@ -1,0 +1,17 @@
+{
+	"$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+	"name": "tengo-nocion",
+	"owner": {
+		"name": "Tengo Noción de Tolo y a la vez nada"
+	},
+	"metadata": {
+		"description": "Org-wide skills for open source coffee projects: start a project, review against the org rules."
+	},
+	"plugins": [
+		{
+			"name": "tengo-nocion",
+			"source": "./plugins/tengo-nocion",
+			"description": "Org rules as skills: new-project bootstrap and org-review."
+		}
+	]
+}

@@ -7,6 +7,7 @@ Agents are co-developers here, and AI clients are first-class users of what we s
 - Every repo has an `AGENTS.md` (start from [`templates/AGENTS.md`](../templates/AGENTS.md)) and a `CLAUDE.md` containing `@AGENTS.md`. Codex, Copilot, Cursor and Gemini read `AGENTS.md` too, so we keep one source of truth.
 - Agents need fast feedback: `bun install`, `bun dev`, lint, typecheck and test run locally with **no secrets** in under a minute where possible. A check an agent can't run is a check it will skip.
 - Rules go in `AGENTS.md`, repeatable procedures in `.claude/skills/`, and must-always actions in hooks or CI. Keep `AGENTS.md` under 200 lines.
+- Install the org plugin (`/plugin install tengo-nocion --marketplace Tengo-Nocion-de-Tolo-y-a-la-vez-nada/.github`) to get the org skills: `new-project` and `org-review`. Add new skills there when a procedure repeats across repos.
 - `@claude` works on every issue and PR, and maintainers' PRs get an automatic review. Install the [`workflow-templates/claude.yml`](../workflow-templates/claude.yml) template from **Actions → New workflow**. It reads the org secret `CLAUDE_CODE_OAUTH_TOKEN`. Only people with write access can trigger it.
 
 ## 2. Products are AI-readable
