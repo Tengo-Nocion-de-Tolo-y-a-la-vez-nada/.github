@@ -18,8 +18,10 @@ The source of truth is https://github.com/Tengo-Nocion-de-Tolo-y-a-la-vez-nada/.
 ```bash
 gh repo create Tengo-Nocion-de-Tolo-y-a-la-vez-nada/<name> --public --license mit --description "<one line>" --clone
 gh repo edit Tengo-Nocion-de-Tolo-y-a-la-vez-nada/<name> --enable-squash-merge --enable-merge-commit=false --enable-rebase-merge=false --delete-branch-on-merge --add-topic coffee --add-topic specialty-coffee
-gh api -X PUT repos/Tengo-Nocion-de-Tolo-y-a-la-vez-nada/<name>/private-vulnerability-reporting
+gh api repos/Tengo-Nocion-de-Tolo-y-a-la-vez-nada/.github/contents/templates/ruleset-main.json --jq .content | base64 -d | gh api -X POST repos/Tengo-Nocion-de-Tolo-y-a-la-vez-nada/<name>/rulesets --input -
 ```
+
+Security features come from the org's "OSS default" code security configuration, which applies automatically to new public repos. Check it with `gh api repos/Tengo-Nocion-de-Tolo-y-a-la-vez-nada/<name>/code-security-configuration --jq .configuration.name`.
 
 Set squash commits to use the PR title: `gh api -X PATCH repos/<org>/<name> -f squash_merge_commit_title=PR_TITLE -f squash_merge_commit_message=PR_BODY`.
 

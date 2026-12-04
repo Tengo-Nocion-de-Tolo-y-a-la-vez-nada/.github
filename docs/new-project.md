@@ -18,14 +18,15 @@ The project starts once there's maintainer consensus (see [GOVERNANCE.md](../GOV
 - Name it in lowercase kebab-case after what it is, not a brand (`cupping-form`, `coffee-origins-data`). Give it a one-line description and topics (`coffee`, `specialty-coffee`, plus the stack).
 - Make it public from day one, with license `MIT` (code). Add `data/LICENSE` (CC BY 4.0) if it holds data.
 - In repo settings: squash merge only, with the PR title as the commit message. Turn on auto-delete of head branches, Discussions off (use the org's), and private vulnerability reporting.
-- Make sure the org ruleset protects `main`: PR required, 1 approval, CI required, no force push.
+- Protect `main` with the repo ruleset in [`templates/ruleset-main.json`](../templates/ruleset-main.json): PR required, squash only, no force push, no deletion. Org-wide rulesets need the paid Team plan, so every repo gets its own. Once the first CI run passes, add CI as a required status check.
+- Security (Dependabot, secret scanning, push protection, private vulnerability reporting, CodeQL) applies automatically: the org's "OSS default" security configuration is the default for new public repos.
 
 ## 3. Bootstrap
 
 - Set up the Bun monorepo layout from [stack.md](stack.md#repo-layout), so that `bun install && bun dev` works with no secrets.
 - Copy [`templates/AGENTS.md`](../templates/AGENTS.md) and fill it in. Add a `CLAUDE.md` containing `@AGENTS.md`.
 - Add `.env.example`, `.gitignore` (including `.env*`, `.tmp/` and build output) and `.github/dependabot.yml` (bun and github-actions, weekly, grouped).
-- Add the **Bun CI** workflow from Actions → New workflow, and turn on CodeQL default setup.
+- Add the **Bun CI** workflow from Actions → New workflow.
 - Write a README that covers what it is, who it's for, a screenshot, how to run it, and its license.
 
 ## 4. Ship
